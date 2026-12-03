@@ -10,4 +10,3 @@
 8. Click Verify, then Upload. Test display, touch, life, commander damage, poison, tax, wireless sync and game resume.
 9. Set a nickname and color. Use v9.5 on every device.
 
-Hardware target from source: JC2432W328C, ST7789 240×320; SPI SCLK 14, MOSI 13, DC 2, CS 15; backlight 27; touch SDA 33, SCL 32, reset 25, address 0x15. No precompiled firmware is supplied. The privacy-cleaned source has not been compiled or physically tested for this release.
