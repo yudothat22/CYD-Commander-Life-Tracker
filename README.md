@@ -4,7 +4,7 @@ A DIY wireless Magic: The Gathering Commander life tracker using the JC2432W328C
 
 An affordable, customizable alternative to dedicated life counters. Run it directly over USB or build a portable version using a battery and slide switch.
 
-**Base Model v1.0 | Firmware v9.5 | Public preview**
+**Base Model v1.0 | Firmware v9.5**
 
 ## Features
 
@@ -23,10 +23,16 @@ An affordable, customizable alternative to dedicated life counters. Run it direc
 
 Use the same v9.5 firmware on every counter. This basic model does not include an external charging port or battery percentage monitoring.
 
-## Project status
+## Downloads
 
-The privacy-reviewed source code and documentation are available now. The 3D print files and illustrated wiring guide are pending upload. The cleaned firmware has not yet been recompiled or hardware-tested. Confirm battery connector polarity, charging support and hardware compatibility before building.
+- [Firmware v9.5 (.ino)](firmware/Commander_Counter_v9_5/Commander_Counter_v9_5.ino)
+- [Case STL](3d-print/STL/Case.stl)
+- [Lid STL](3d-print/STL/Lid.stl)
+- [Button Set STL](3d-print/STL/Button-Set.stl)
+- [Wiring illustration](docs/Wiring.png)
 
-See the [privacy review](docs/Privacy.md) and [release checklist](docs/Release-Checklist.md). A public license has not yet been selected.
+All three print files are standard STL files and can be opened in Bambu Studio or other compatible slicers.
+
+The published v9.5 firmware is a privacy-cleaned copy of the original; gameplay and hardware configuration are unchanged. Compile and test it on your display before assembly. Verify battery connector polarity, charging support and hardware compatibility before connecting a battery.
 
 This is an independent fan-made project and is not affiliated with Wizards of the Coast.
