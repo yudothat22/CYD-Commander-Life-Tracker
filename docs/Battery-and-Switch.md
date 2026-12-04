@@ -20,4 +20,8 @@ The diagram shows logical wiring, not verified connector pin order. Disconnect U
 
 Charging is not assumed: confirm onboard charging support, cell compatibility, charge current and switch position from documentation for your exact board. Switching off can disconnect the battery from its charger. If charging support cannot be confirmed, disconnect the battery and use a compatible dedicated charger. Do not connect the cell to a 5 V or 3.3 V header. The separate charger and gauge build is outside this release.
 
-The full wiring illustration is pending upload.
+## Wiring illustration
+
+![Base model battery and switch wiring](Wiring.png)
+
+[Open the full-size wiring diagram](Wiring.png).
